@@ -1,0 +1,39 @@
+{
+  "alunos": [
+    {
+      "matricula": 1,
+      "nome": "Ana Beatriz Silva",
+      "idade": 14,
+      "serie": "8º ano",
+      "sexo": "Feminino"
+    },
+    {
+      "matricula": 2,
+      "nome": "Carlos Henrique Santos",
+      "idade": 15,
+      "serie": "9º ano",
+      "sexo": "Masculino"
+    },
+    {
+      "matricula": 3,
+      "nome": "Mariana Oliveira",
+      "idade": 13,
+      "serie": "7º ano",
+      "sexo": "Feminino"
+    },
+    {
+      "matricula": 4,
+      "nome": "Pedro Lucas Almeida",
+      "idade": 16,
+      "serie": "1º ano do Ensino Médio",
+      "sexo": "Masculino"
+    },
+    {
+      "matricula": 5,
+      "nome": "Nailton Juarez",
+      "idade": "30",
+      "serie": "Faculdade 333",
+      "sexo": "Feminino"
+    }
+  ]
+}
